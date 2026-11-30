@@ -1,6 +1,6 @@
 ## Nathnael Dejene — Machine Learning & AI Engineer
 
-ML and software engineer (M.Sc. Computer Engineering) building computer vision, LLM/RAG and inference systems, from model training to fast, tested deployment. Computer Vision Engineer at the Ethiopian Artificial Intelligence Institute.
+ML and software engineer (M.Sc. Computer Engineering) building computer vision, LLM/RAG and inference systems, from model training to fast, tested deployment. 
 
 Open to remote ML, AI, computer vision and software engineering roles.
 
